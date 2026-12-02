@@ -360,7 +360,7 @@ if('serviceWorker' in navigator&&location.protocol!=='file:'){addEventListener('
   const hullMat=M(0xffffff,.85,{map:plankTex,side:THREE.DoubleSide}),rimMat=M(0x633a1a,.8),ropeMat=M(0x735634,.95);
 
   add(hero,new THREE.SphereGeometry(1,22,12,0,Math.PI*2,Math.PI/2,Math.PI/2),hullMat,0,-.1,.15).scale.set(.66,.62,1.55);
-  add(hero,new THREE.TorusGeometry(1,.035,6,30),rimMat,0,-.1,.15).scale.set(.66,1.55,1).rotation.x=Math.PI/2;
+  {const rimM=add(hero,new THREE.TorusGeometry(1,.035,6,30),rimMat,0,-.1,.15);rimM.scale.set(.66,1.55,1);rimM.rotation.x=Math.PI/2;}
   limb(hero,new THREE.Vector3(0,-.42,1.2),new THREE.Vector3(0,1.5,1.2),.04,.03,rimMat,6);
   const flagG=new THREE.Group();flagG.position.set(0,1.28,1.2);hero.add(flagG);
   const flagMesh=add(flagG,new THREE.PlaneGeometry(.7,.45,6,1),new THREE.MeshStandardMaterial({map:flagTex,side:THREE.DoubleSide,roughness:.9}),.35,0,0);
