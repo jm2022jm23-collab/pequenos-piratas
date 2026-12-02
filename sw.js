@@ -1,5 +1,5 @@
 // Guarda el juego para jugar sin conexión. Sube el número de VERSION al publicar cambios.
-const VERSION = 'pequenos-v1-1';
+const VERSION = 'pequenos-v1-2';
 const THREE_URL = 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js';
 const LOCAL_THREE = 'vendor/three.min.js';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png'];
